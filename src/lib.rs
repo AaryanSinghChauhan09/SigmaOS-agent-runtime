@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+#![forbid(unsafe_code)]
+#![deny(clippy::all)]
 //! Common agent lifecycle, permissions, execution, and audit APIs
 //!
 //! Subsystem component of SigmaOS following core architectural principles:
