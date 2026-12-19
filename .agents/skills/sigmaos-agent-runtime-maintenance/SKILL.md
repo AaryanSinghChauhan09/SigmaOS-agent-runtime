@@ -1,6 +1,6 @@
 ---
 name: sigmaos-agent-runtime-maintenance
-description: Maintain SigmaOS-agent-runtime (system): GitHub description is a placeholder; component scope remains unclassified.
+description: "Maintain SigmaOS-agent-runtime (system): GitHub description is a placeholder; component scope remains unclassified."
 ---
 
 # SigmaOS-agent-runtime Maintenance & Parity Skill
