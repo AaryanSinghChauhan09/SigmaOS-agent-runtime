@@ -1,6 +1,6 @@
 # SigmaOS-agent-runtime
 
-GitHub description is a placeholder; component scope remains unclassified.
+Common agent lifecycle, permissions, execution, and audit APIs.
 
 ## Overview
 
